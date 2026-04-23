@@ -1,6 +1,6 @@
-# CRUD em JSON com Node.js
+# CRUD em JSON com Python
 
-Projeto simples para praticar operações de CRUD (Create, Read, Update, Delete) usando um arquivo JSON como base de dados, sem banco e sem frameworks.
+Projeto simples para praticar operações de CRUD (Create, Read, Update, Delete) utilizando um arquivo JSON como base de dados, sem uso de banco de dados ou frameworks.
 
 ## Funcionalidades
 
@@ -12,7 +12,7 @@ Deletar uma pessoa pelo ID
 
 ## Estrutura dos dados
 
-O arquivo `dados.json` é organizado assim:
+O arquivo `dados.json` é organizado da seguinte forma:
 
 ```json
 {
@@ -33,17 +33,16 @@ Cada registro possui:
 
 ## Tecnologias
 
-Node.js
-Módulo `fs`
-prompt-sync
+Python
+Módulos `json` e `os`
 
 ## Como executar
 
-Instale a dependência:
-npm install prompt-sync
+Execute o arquivo Python no terminal:
 
-Execute o projeto:
-node app.js
+```
+python app.py
+```
 
 ## Observações
 
@@ -53,5 +52,5 @@ O ID é gerado automaticamente
 
 ## Arquivos
 
-`app.js`
+`app.py`
 `dados.json`
