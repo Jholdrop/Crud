@@ -41,7 +41,8 @@ Módulos `json` e `os`
 Execute o arquivo Python no terminal:
 
 ```
-python app.py
+python crud.py ou
+rode com a opção RUN do VSCODE
 ```
 
 ## Observações
@@ -52,5 +53,5 @@ O ID é gerado automaticamente
 
 ## Arquivos
 
-`app.py`
+`crud.py`
 `dados.json`
